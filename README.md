@@ -12,3 +12,6 @@ Simple Python script that analyzes log files and counts error occurrences.
 
 ## Usage
 python analyzer.py
+
+# log_analyzer
+python script for analyzing log files.
